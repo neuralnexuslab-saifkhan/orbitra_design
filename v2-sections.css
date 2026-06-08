@@ -1,0 +1,158 @@
+/* ============================================================
+   ORBITRA v2 — Extended sections
+   Bento grid, floating integrations, template showcase,
+   Intercom-style feature cards
+   ============================================================ */
+
+/* ── INTERCOM-STYLE FEATURE CARDS (replaces "What's inside") ── */
+.feat-bento { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.feat-bento .fb-card {
+  background: var(--bg2); border: 1px solid var(--border-dark); border-radius: var(--r);
+  padding: 28px 26px; overflow: hidden; position: relative;
+  transition: border-color .25s, transform .25s;
+}
+.feat-bento .fb-card:hover { border-color: var(--accent-border); transform: translateY(-3px); }
+.fb-card h3 { font-size: 20px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+.fb-card > p { font-size: 14px; color: var(--text2); line-height: 1.6; margin-bottom: 20px; max-width: 44ch; }
+.fb-card .fb-ui { border-radius: 10px; overflow: hidden; }
+
+/* mini UIs inside feature cards */
+.fb-mock { background: var(--bg); border: 1px solid var(--border-dark); border-radius: 10px; padding: 16px; }
+.fb-mock .fm-row { display: flex; align-items: center; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--border-dark); font-size: 13px; }
+.fb-mock .fm-row:last-child { border-bottom: 0; }
+.fb-mock .fm-label { color: var(--text2); }
+.fb-mock .fm-val { color: #fff; font-weight: 600; font-size: 12px; }
+.fb-mock .fm-bar { flex: 1; height: 8px; background: var(--bg3); border-radius: 4px; margin: 0 14px; }
+.fb-mock .fm-bar-fill { height: 100%; border-radius: 4px; }
+.fb-mock .fm-bar-fill.purple { background: linear-gradient(90deg, var(--accent), var(--accent-light)); }
+.fb-mock .fm-bar-fill.teal { background: var(--teal); }
+.fb-mock .fm-head { font-size: 12px; font-weight: 600; color: var(--text3); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 10px; }
+.fb-chip { display: inline-flex; align-items: center; gap: 5px; font-size: 11px; font-weight: 600; padding: 4px 10px; border-radius: 6px; }
+.fb-chip.green { background: rgba(16,185,129,.12); color: var(--teal); }
+.fb-chip.amber { background: rgba(245,158,11,.12); color: var(--amber); }
+.fb-chip.purple { background: var(--accent-soft); color: var(--accent-light); }
+.fb-chip.red { background: rgba(239,68,68,.12); color: #f87171; }
+
+/* webhook timeline */
+.wh-timeline { display: flex; flex-direction: column; gap: 10px; }
+.wh-item { display: flex; align-items: flex-start; gap: 10px; font-size: 13px; }
+.wh-dot { width: 8px; height: 8px; border-radius: 50%; margin-top: 5px; flex-shrink: 0; }
+.wh-dot.green { background: var(--teal); box-shadow: 0 0 6px rgba(16,185,129,.5); }
+.wh-item .wh-text { color: var(--text2); line-height: 1.4; }
+.wh-item .wh-text b { color: #fff; font-weight: 600; }
+.wh-item .wh-time { margin-left: auto; font-family: var(--mono); font-size: 11px; color: var(--text3); white-space: nowrap; }
+
+/* search/filter mock */
+.search-mock { display: flex; align-items: center; gap: 8px; padding: 10px 14px; background: var(--bg); border: 1px solid var(--border-dark); border-radius: 8px; margin-bottom: 10px; }
+.search-mock .sm-icon { color: var(--text3); font-size: 14px; }
+.search-mock .sm-text { font-size: 13px; color: var(--text3); }
+.search-results { display: flex; flex-direction: column; gap: 6px; }
+.sr-item { display: flex; align-items: center; gap: 10px; padding: 8px 12px; background: var(--bg); border: 1px solid var(--border-dark); border-radius: 8px; font-size: 13px; }
+.sr-item .sr-name { color: #fff; font-weight: 500; }
+.sr-item .sr-arrow { margin-left: auto; color: var(--text3); }
+
+/* bottom row smaller cards */
+.feat-bento-bottom { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 14px; }
+.feat-bento-bottom .fb-card h3 { font-size: 17px; }
+.feat-bento-bottom .fb-card > p { font-size: 13px; }
+
+/* ── BENTO MASONRY ("Your products, listings, templates...") ── */
+.bento-sec { padding: 100px 0; }
+.bento-head { text-align: center; max-width: 700px; margin: 0 auto 52px; }
+.bento-head h2 { font-size: clamp(30px, 4.5vw, 50px); margin-top: 14px; line-height: 1.08; }
+.bento-head h2 .fade { color: var(--ink3); }
+.bento-head p { font-size: 17px; color: var(--ink3); margin-top: 16px; line-height: 1.6; }
+
+.bento-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: minmax(160px, auto);
+  gap: 12px; max-width: 1000px; margin: 0 auto;
+}
+.bento-card {
+  background: #fff; border: 1px solid var(--border-light); border-radius: 14px;
+  padding: 20px; overflow: hidden; transition: transform .25s, box-shadow .25s;
+}
+.bento-card:hover { transform: translateY(-3px); box-shadow: 0 12px 32px -12px rgba(9,9,11,.1); }
+.bento-card.span2 { grid-column: span 2; }
+.bento-card.span2r { grid-row: span 2; }
+.bc-head { display: flex; align-items: center; gap: 9px; margin-bottom: 12px; }
+.bc-icon { width: 36px; height: 36px; border-radius: 9px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 14px; color: #fff; flex-shrink: 0; }
+.bc-head .bc-nm { font-size: 14px; font-weight: 700; color: var(--ink); }
+.bc-head .bc-st { margin-left: auto; font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 6px; }
+.bc-body { font-size: 13px; color: var(--ink3); line-height: 1.5; }
+.bc-mini-list { list-style: none; display: flex; flex-direction: column; gap: 4px; }
+.bc-mini-list li { display: flex; align-items: center; gap: 8px; padding: 6px 10px; background: var(--surface2); border-radius: 7px; font-size: 12px; color: var(--ink2); }
+.bc-mini-list .ml-ck { color: var(--teal); font-weight: 700; }
+.bc-bar { height: 6px; border-radius: 3px; background: var(--surface3); margin: 8px 0; }
+.bc-bar-fill { height: 100%; border-radius: 3px; }
+
+/* ── FLOATING INTEGRATIONS ── */
+.integ-sec { padding: 100px 0; position: relative; overflow: hidden; }
+.integ-cloud { position: relative; max-width: 700px; margin: 0 auto; height: 220px; }
+.integ-icon {
+  position: absolute; width: var(--sz, 56px); height: var(--sz, 56px);
+  border-radius: 16px; background: #fff; border: 1px solid var(--border-light);
+  box-shadow: 0 6px 20px -8px rgba(9,9,11,.12); display: flex; align-items: center; justify-content: center;
+  font-weight: 800; font-size: calc(var(--sz, 56px) * .36); color: var(--c, #333);
+  transition: transform .3s ease, box-shadow .3s ease;
+  animation: float-icon 6s ease-in-out infinite;
+  animation-delay: var(--dl, 0s);
+}
+.integ-icon:hover { transform: scale(1.1) translateY(-4px); box-shadow: 0 12px 30px -10px rgba(9,9,11,.18); }
+@keyframes float-icon { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+
+.integ-text { text-align: center; max-width: 560px; margin: 0 auto; }
+.integ-text .eyebrow { margin-bottom: 12px; display: block; }
+.integ-text h2 { font-size: clamp(28px, 4vw, 44px); margin-bottom: 16px; }
+.integ-text p { font-size: 16px; color: var(--ink3); line-height: 1.6; margin-bottom: 20px; }
+.integ-link { font-size: 15px; font-weight: 700; color: var(--accent); display: inline-flex; align-items: center; gap: 6px; }
+.integ-link:hover { text-decoration: underline; }
+
+/* ── DARK TEMPLATE SHOWCASE (lemlist style) ── */
+.tmpl-sec { padding: 100px 0; position: relative; overflow: hidden; }
+.tmpl-sec::before {
+  content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 4px;
+  background: linear-gradient(180deg, var(--accent), var(--accent-light));
+  border-radius: 0 2px 2px 0;
+}
+.tmpl-head { text-align: center; max-width: 620px; margin: 0 auto 52px; }
+.tmpl-head h2 { font-size: clamp(30px, 4.5vw, 50px); margin-bottom: 16px; }
+.tmpl-head p { font-size: 17px; color: var(--text2); line-height: 1.6; }
+.tmpl-split { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; max-width: 960px; margin: 0 auto; }
+.tmpl-mock {
+  background: var(--bg2); border: 1px solid var(--border-dark); border-radius: 14px;
+  padding: 22px; overflow: hidden;
+}
+.tmpl-mock .tm-head { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; padding-bottom: 14px; border-bottom: 1px solid var(--border-dark); }
+.tmpl-mock .tm-head b { font-size: 16px; color: #fff; }
+.tmpl-mock .tm-head .st { margin-left: auto; }
+.tm-row { display: grid; grid-template-columns: 1fr auto 1fr; gap: 10px; align-items: center; padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,.04); font-size: 13px; }
+.tm-row:last-child { border-bottom: 0; }
+.tm-field { color: var(--text2); padding: 6px 12px; background: var(--bg); border-radius: 6px; border: 1px solid var(--border-dark); }
+.tm-arrow { color: var(--accent-light); font-weight: 700; }
+.tm-mapped { color: #fff; font-weight: 600; padding: 6px 12px; background: var(--accent-soft); border-radius: 6px; border: 1px solid var(--accent-border); }
+.tmpl-info { display: flex; flex-direction: column; gap: 16px; }
+.tmpl-info .ti-card { background: var(--bg2); border: 1px solid var(--border-dark); border-radius: 12px; padding: 18px 20px; }
+.ti-card .ti-h { display: flex; align-items: center; gap: 9px; margin-bottom: 6px; }
+.ti-card .ti-h b { font-size: 15px; color: #fff; }
+.ti-card p { font-size: 13px; color: var(--text2); line-height: 1.5; }
+.ti-card .ti-num { font-family: var(--font); font-size: 32px; font-weight: 800; color: var(--accent-light); letter-spacing: -0.02em; }
+
+/* quote at bottom of template section */
+.tmpl-quote {
+  display: flex; align-items: center; gap: 14px; max-width: 960px; margin: 36px auto 0;
+  background: var(--bg2); border: 1px solid var(--border-dark); border-radius: 12px; padding: 18px 22px;
+}
+.tmpl-quote .tq-av { width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, var(--accent), var(--accent-light)); display: flex; align-items: center; justify-content: center; font-weight: 700; color: #fff; font-size: 14px; flex-shrink: 0; }
+.tmpl-quote .tq-text { font-size: 14px; color: var(--text2); line-height: 1.5; font-style: italic; }
+.tmpl-quote .tq-text b { color: #fff; font-style: normal; }
+
+@media (max-width: 940px) {
+  .feat-bento, .feat-bento-bottom { grid-template-columns: 1fr; }
+  .bento-grid { grid-template-columns: 1fr 1fr; }
+  .bento-card.span2 { grid-column: span 1; }
+  .tmpl-split { grid-template-columns: 1fr; }
+  .integ-cloud { height: 180px; }
+}
+@media (max-width: 560px) {
+  .bento-grid { grid-template-columns: 1fr; }
+}

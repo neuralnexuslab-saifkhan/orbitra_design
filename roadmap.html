@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Roadmap — Orbitra</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="pages.css">
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-mark"><span class="ring"></span><span class="ring tilt"></span><span class="core"></span></span>
+      Orbitra
+    </a>
+    <div class="nav-links">
+      <a href="features.html">Features</a>
+      <a href="integrations.html">Integrations</a>
+      <a href="roadmap.html" class="active">Roadmap</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="#docs">Docs</a>
+    </div>
+    <div class="nav-right">
+      <a href="#" class="login">Log in</a>
+      <a href="#" class="btn btn-primary">Get started free <span class="arr">→</span></a>
+      <button class="nav-burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- ══ PAGE HERO ══ -->
+<header class="phero" data-screen-label="Roadmap hero">
+  <div class="hero-glow"></div>
+  <div class="hero-grid"></div>
+  <div class="wrap">
+    <span class="eyebrow pill reveal">Product roadmap</span>
+    <h1 class="reveal">What we've built, what we're building, <span class="accentword">and what's next.</span></h1>
+    <p class="reveal">Orbitra is in active development. Here's a transparent look at everything that's live today and everything on our roadmap.</p>
+    <div class="hero-cta reveal" style="justify-content:center;margin-top:30px;">
+      <a href="#" class="btn btn-ghost">Have a feature request? Tell us <span class="arr">→</span></a>
+    </div>
+  </div>
+</header>
+
+<!-- ══ LEGEND ══ -->
+<section class="sec" style="padding-top:0" data-screen-label="Status legend">
+  <div class="wrap">
+    <div class="legend reveal">
+      <span class="li"><span class="d" style="background:var(--teal-light)"></span>Live <small>— available today</small></span>
+      <span class="li"><span class="d" style="background:var(--blue)"></span>In progress <small>— launching soon</small></span>
+      <span class="li"><span class="d" style="background:var(--amber)"></span>Coming soon <small>— confirmed target</small></span>
+      <span class="li"><span class="d" style="background:var(--gray)"></span>Planned <small>— timeline TBD</small></span>
+    </div>
+  </div>
+</section>
+
+<!-- ══ BOARD ══ -->
+<section class="sec" style="padding-top:0" data-screen-label="Roadmap board">
+  <div class="wrap">
+    <div class="board">
+      <!-- LIVE -->
+      <div class="bcol reveal">
+        <div class="bcol-head" style="color:var(--teal-light)"><span class="d" style="background:var(--teal-light)"></span>Live now<span class="ct">11</span></div>
+        <div class="rcard"><h4>Shopify source integration</h4><p>Connect your Shopify store and sync your full catalog via OAuth and real-time webhooks.</p><span class="tag-cat">Integrations</span></div>
+        <div class="rcard"><h4>eBay publishing</h4><p>Create, revise, relist, and bulk publish listings directly to your eBay account.</p><span class="tag-cat">Publishing</span></div>
+        <div class="rcard"><h4>Amazon account connection</h4><p>Connect your Amazon Seller Central account via SP-API OAuth — ready for publishing.</p><span class="tag-cat">Integrations</span></div>
+        <div class="rcard"><h4>Bulk publish pipeline</h4><p>Submit up to 100,000 products for background publishing across marketplaces in one request.</p><span class="tag-cat">Publishing</span></div>
+        <div class="rcard"><h4>Listing templates (eBay)</h4><p>Reusable eBay configurations — category, condition, policies, and attribute mappings.</p><span class="tag-cat">Templates</span></div>
+        <div class="rcard"><h4>CSV import</h4><p>Import from a CSV with per-row validation and async batch processing for large files.</p><span class="tag-cat">Catalog</span></div>
+        <div class="rcard"><h4>Product catalog management</h4><p>Full product CRUD with multi-variant support, image upload, SKU and status controls.</p><span class="tag-cat">Catalog</span></div>
+        <div class="rcard"><h4>Activity logs — API requests</h4><p>Full history of every HTTP request Orbitra makes, with filters and error details.</p><span class="tag-cat">Monitoring</span></div>
+        <div class="rcard"><h4>Activity logs — jobs</h4><p>Full history of every import, sync, and publish job with affected products and errors.</p><span class="tag-cat">Monitoring</span></div>
+        <div class="rcard"><h4>eBay category browser</h4><p>Search and browse eBay's full category tree to find the exact node for your products.</p><span class="tag-cat">Publishing</span></div>
+        <div class="rcard"><h4>eBay business policies</h4><p>Fetch and apply your Seller Hub fulfillment, payment, and return policies to templates.</p><span class="tag-cat">Publishing</span></div>
+      </div>
+
+      <!-- IN PROGRESS -->
+      <div class="bcol reveal">
+        <div class="bcol-head" style="color:#93c5fd"><span class="d" style="background:var(--blue)"></span>In progress<span class="ct">1</span></div>
+        <div class="rcard"><h4>Amazon listing publishing</h4><p>Create and manage Amazon product listings via the SP-API bulk publishing pipeline.</p><span class="tag-cat">Publishing</span></div>
+      </div>
+
+      <!-- COMING SOON -->
+      <div class="bcol reveal">
+        <div class="bcol-head" style="color:var(--amber)"><span class="d" style="background:var(--amber)"></span>Coming soon<span class="ct">6</span></div>
+        <div class="rcard"><h4>BigCommerce source integration</h4><p>Connect your BigCommerce store and import your full product catalog.</p><span class="tag-cat">Integrations</span></div>
+        <div class="rcard"><h4>WooCommerce source integration</h4><p>Import products directly from your WooCommerce store via API key connection.</p><span class="tag-cat">Integrations</span></div>
+        <div class="rcard"><h4>Shopline source integration</h4><p>Connect your Shopline store and sync your catalog into Orbitra.</p><span class="tag-cat">Integrations</span></div>
+        <div class="rcard"><h4>Etsy publishing</h4><p>Publish listings to your Etsy shop — taxonomy, shipping profiles, and settings covered.</p><span class="tag-cat">Publishing</span></div>
+        <div class="rcard"><h4>Walmart Marketplace publishing</h4><p>List products on Walmart.com with full template and bulk publish support.</p><span class="tag-cat">Publishing</span></div>
+        <div class="rcard"><h4>Amazon listing templates</h4><p>Configure Amazon-specific settings — ASIN matching, FBA/FBM, category attributes.</p><span class="tag-cat">Templates</span></div>
+      </div>
+
+      <!-- PLANNED -->
+      <div class="bcol reveal">
+        <div class="bcol-head" style="color:#9ca3af"><span class="d" style="background:var(--gray)"></span>Planned<span class="ct">7</span></div>
+        <div class="rcard"><h4>Job completion notifications</h4><p>Get notified when a bulk publish job completes or fails — in-app alerts and email.</p><span class="tag-cat">Monitoring</span></div>
+        <div class="rcard"><h4>Publish status progress</h4><p>Live progress bar showing how many products have published out of the total submitted.</p><span class="tag-cat">Publishing</span></div>
+        <div class="rcard"><h4>Multi-user accounts</h4><p>Invite team members with role-based access controls.</p><span class="tag-cat">Platform</span></div>
+        <div class="rcard"><h4>Analytics dashboard</h4><p>Listing performance across marketplaces — views, conversion, revenue by channel.</p><span class="tag-cat">Analytics</span></div>
+        <div class="rcard"><h4>Inventory sync</h4><p>Real-time inventory quantity sync across all connected marketplaces.</p><span class="tag-cat">Catalog</span></div>
+        <div class="rcard"><h4>Price rules engine</h4><p>Dynamic pricing rules — apply markups or channel-specific strategies automatically.</p><span class="tag-cat">Catalog</span></div>
+        <div class="rcard"><h4>Order management</h4><p>Pull orders from eBay, Amazon, Etsy, and Walmart into a single order inbox.</p><span class="tag-cat">Platform</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CHANGELOG ══ -->
+<section class="sec sec-light" data-screen-label="Recently shipped">
+  <div class="wrap">
+    <div class="sec-head reveal" style="text-align:left;margin:0 0 36px;">
+      <span class="eyebrow">Changelog</span>
+      <h2 style="margin-top:14px">Recently shipped</h2>
+    </div>
+    <div class="changelog">
+      <div class="clog-row reveal"><div class="clog-date">Jun 2025</div><div><div class="cl-t">Amazon SP-API OAuth</div><div class="cl-d">Connect your Amazon Seller Central account to Orbitra.</div></div></div>
+      <div class="clog-row reveal"><div class="clog-date">May 2025</div><div><div class="cl-t">Bulk publish retry</div><div class="cl-d">Retry all failed publish jobs for any marketplace with one click.</div></div></div>
+      <div class="clog-row reveal"><div class="clog-date">Apr 2025</div><div><div class="cl-t">eBay direct listing CRUD</div><div class="cl-d">Create, view, revise, and relist individual eBay listings.</div></div></div>
+      <div class="clog-row reveal"><div class="clog-date">Mar 2025</div><div><div class="cl-t">Job logs filtering</div><div class="cl-d">Filter background job history by queue, type, and status.</div></div></div>
+      <div class="clog-row reveal"><div class="clog-date">Feb 2025</div><div><div class="cl-t">Shopify webhook sync</div><div class="cl-d">Real-time product updates from Shopify pushed to active marketplace listings.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FEATURE REQUEST CTA ══ -->
+<section class="finalcta" data-screen-label="Feature request">
+  <div class="glow"></div>
+  <div class="wrap">
+    <h2 class="reveal">Don't see what you need?</h2>
+    <p class="reveal">Orbitra's roadmap is shaped by the merchants using it. If a platform, publishing feature, or workflow tool is missing — tell us. Every request is reviewed by our product team.</p>
+    <div class="cta-row reveal">
+      <a href="#" class="btn btn-primary btn-lg">Submit a feature request <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer" id="docs">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-mark"><span class="ring"></span><span class="ring tilt"></span><span class="core"></span></span>
+          Orbitra
+        </a>
+        <p>Multi-channel selling, simplified.</p>
+        <div class="foot-social"><a href="#" aria-label="X">X</a><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="YouTube">▶</a></div>
+      </div>
+      <div class="foot-col">
+        <h4>Product</h4>
+        <a href="features.html">Features</a>
+        <a href="integrations.html">Integrations</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="roadmap.html">Roadmap</a>
+        <a href="roadmap.html">Changelog</a>
+      </div>
+      <div class="foot-col">
+        <h4>Resources</h4>
+        <a href="#">Documentation</a>
+        <a href="#">Getting started</a>
+        <a href="#">API reference</a>
+        <a href="#">Blog</a>
+        <a href="#">Status page</a>
+      </div>
+      <div class="foot-col">
+        <h4>Company</h4>
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Contact</a>
+        <a href="#">Privacy policy</a>
+        <a href="#">Terms of service</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2025 Orbitra. All rights reserved.</span>
+      <div class="mini-pills"><span>Shopify</span><span>·</span><span>eBay</span><span>·</span><span>Amazon</span><span>·</span><span>Etsy</span><span>·</span><span>Walmart</span></div>
+    </div>
+  </div>
+</footer>
+
+<div id="tweaks-root"></div>
+
+<script>
+  window.addEventListener('load', function () {
+    setTimeout(function () {
+      document.querySelectorAll('.reveal').forEach(function (el) {
+        if (!el.classList.contains('in')) { el.style.opacity = '1'; el.style.transform = 'none'; el.classList.add('in'); }
+      });
+    }, 1800);
+  });
+</script>
+<script src="app.js"></script>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="tweaks-app.jsx"></script>
+
+</body>
+</html>

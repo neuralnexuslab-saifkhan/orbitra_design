@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Orbitra — One catalog. Every marketplace.</title>
+<link rel="stylesheet" href="v2-styles.css">
+<link rel="stylesheet" href="v2-sections.css">
+</head>
+<body>
+
+<!-- ══ NAV ══ -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <span class="logo-mark"><span class="ring"></span><span class="ring tilt"></span><span class="core"></span></span>
+      Orbitra
+    </a>
+    <div class="nav-links">
+      <a href="features.html">Features</a>
+      <a href="integrations.html">Integrations</a>
+      <a href="roadmap.html">Roadmap</a>
+      <a href="pricing.html">Pricing</a>
+    </div>
+    <div class="nav-right">
+      <a href="#" class="login">Log in</a>
+      <a href="#" class="btn btn-primary" style="padding:10px 20px;font-size:14px">Get started free <span class="arr">→</span></a>
+    </div>
+  </div>
+</nav>
+
+<!-- ══ HERO ══ -->
+<header class="hero sec-dark" data-screen-label="Hero">
+  <div class="hero-glow"></div>
+  <div class="wrap">
+    <span class="pill rv">Multi-channel product publishing</span>
+    <h1 class="rv">One catalog.<br><span class="grad">Every marketplace.</span></h1>
+    <p class="hero-sub rv">Import from Shopify. Publish to eBay, Amazon, Etsy &amp; Walmart in one click. No copying. No reformatting. No manual sync.</p>
+    <div class="hero-cta rv">
+      <a href="#" class="btn btn-primary">Get started free <span class="arr">→</span></a>
+      <a href="#compare" class="btn btn-outline">See how it works</a>
+    </div>
+  </div>
+
+  <!-- static constellation graphic -->
+  <div class="constellation rv" style="margin:48px auto 0;max-width:520px">
+    <svg viewBox="0 0 520 380" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block">
+      <!-- connection lines -->
+      <g stroke="#3f3f46" stroke-width="1.2" opacity=".45">
+        <line x1="260" y1="190" x2="108" y2="72"/>
+        <line x1="260" y1="190" x2="412" y2="72"/>
+        <line x1="260" y1="190" x2="450" y2="200"/>
+        <line x1="260" y1="190" x2="412" y2="318"/>
+        <line x1="260" y1="190" x2="108" y2="318"/>
+        <line x1="260" y1="190" x2="68" y2="200"/>
+        <line x1="260" y1="190" x2="260" y2="42"/>
+        <line x1="260" y1="190" x2="260" y2="348"/>
+        <!-- cross-connections -->
+        <line x1="108" y1="72" x2="260" y2="42"/>
+        <line x1="260" y1="42" x2="412" y2="72"/>
+        <line x1="412" y1="72" x2="450" y2="200"/>
+        <line x1="450" y1="200" x2="412" y2="318"/>
+        <line x1="412" y1="318" x2="260" y2="348"/>
+        <line x1="260" y1="348" x2="108" y2="318"/>
+        <line x1="108" y1="318" x2="68" y2="200"/>
+        <line x1="68" y1="200" x2="108" y2="72"/>
+      </g>
+
+      <!-- center: Orbitra icon -->
+      <rect x="210" y="140" width="100" height="100" rx="22" fill="url(#orbGrad)" stroke="rgba(167,139,250,0.4)" stroke-width="1.5"/>
+      <!-- orbitra ring marks inside icon -->
+      <ellipse cx="260" cy="190" rx="28" ry="28" fill="none" stroke="#fff" stroke-width="1.8" opacity=".7"/>
+      <ellipse cx="260" cy="190" rx="28" ry="12" fill="none" stroke="#c4b5fd" stroke-width="1.5" opacity=".6" transform="rotate(60 260 190)"/>
+      <circle cx="260" cy="190" r="6" fill="#fff" opacity=".9"/>
+
+      <!-- outer nodes -->
+      <!-- Shopify (top) -->
+      <circle cx="260" cy="42" r="18" fill="#95bf47"/>
+      <text x="260" y="47" text-anchor="middle" fill="#1a3a08" font-size="12" font-weight="700" font-family="Plus Jakarta Sans,sans-serif">S</text>
+
+      <!-- eBay (top-left) -->
+      <circle cx="108" cy="72" r="22" fill="#e53238"/>
+      <text x="108" y="78" text-anchor="middle" fill="#fff" font-size="13" font-weight="700" font-family="Plus Jakarta Sans,sans-serif">e</text>
+
+      <!-- Amazon (top-right) -->
+      <circle cx="412" cy="72" r="20" fill="#ff9900"/>
+      <text x="412" y="78" text-anchor="middle" fill="#1a1a1a" font-size="12" font-weight="700" font-family="Plus Jakarta Sans,sans-serif">a</text>
+
+      <!-- Walmart (right) -->
+      <circle cx="450" cy="200" r="24" fill="#0071dc"/>
+      <text x="450" y="206" text-anchor="middle" fill="#fff" font-size="12" font-weight="700" font-family="Plus Jakarta Sans,sans-serif">W</text>
+
+      <!-- Etsy (bottom-right) -->
+      <circle cx="412" cy="318" r="16" fill="#f56400"/>
+      <text x="412" y="323" text-anchor="middle" fill="#fff" font-size="11" font-weight="700" font-family="Plus Jakarta Sans,sans-serif">E</text>
+
+      <!-- WooCommerce (bottom) -->
+      <circle cx="260" cy="348" r="17" fill="#7f54b3"/>
+      <text x="260" y="353" text-anchor="middle" fill="#fff" font-size="11" font-weight="700" font-family="Plus Jakarta Sans,sans-serif">W</text>
+
+      <!-- BigCommerce (bottom-left) -->
+      <circle cx="108" cy="318" r="15" fill="#3f3f46"/>
+      <text x="108" y="323" text-anchor="middle" fill="#fff" font-size="10" font-weight="700" font-family="Plus Jakarta Sans,sans-serif">B</text>
+
+      <!-- Shopline (left) -->
+      <circle cx="68" cy="200" r="14" fill="#52525b"/>
+      <text x="68" y="205" text-anchor="middle" fill="#fff" font-size="10" font-weight="700" font-family="Plus Jakarta Sans,sans-serif">S</text>
+
+      <!-- small decorative dots on some lines -->
+      <circle cx="184" cy="131" r="3" fill="#7c3aed" opacity=".5"/>
+      <circle cx="336" cy="131" r="3" fill="#7c3aed" opacity=".5"/>
+      <circle cx="370" cy="260" r="2.5" fill="#a78bfa" opacity=".4"/>
+      <circle cx="150" cy="260" r="2.5" fill="#a78bfa" opacity=".4"/>
+
+      <defs>
+        <linearGradient id="orbGrad" x1="210" y1="140" x2="310" y2="240" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#7c3aed"/>
+          <stop offset="100%" stop-color="#a78bfa"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+</header>
+
+<!-- ══ MANIFESTO (scroll text reveal — lemlist style) ══ -->
+<section class="manifesto sec-light" data-screen-label="Manifesto">
+  <div class="wrap">
+    <p class="mline rv" data-reveal-line>You didn't start a business to copy-paste listings.</p>
+    <p class="mline rv" data-reveal-line>You started it to <span class="em">sell things.</span></p>
+    <p class="mline rv" data-reveal-line>&nbsp;</p>
+    <p class="mline rv" data-reveal-line>But every marketplace has its own rules.</p>
+    <p class="mline rv" data-reveal-line>Its own categories. Its own field names.</p>
+    <p class="mline rv" data-reveal-line>Its own way of doing <span class="em">everything.</span></p>
+    <p class="mline rv" data-reveal-line>&nbsp;</p>
+    <p class="mline rv" data-reveal-line>So you end up maintaining four dashboards,</p>
+    <p class="mline rv" data-reveal-line>updating four sets of listings,</p>
+    <p class="mline rv" data-reveal-line>and spending hours on work that should take <span class="em">minutes.</span></p>
+    <p class="mline rv" data-reveal-line>&nbsp;</p>
+    <p class="mline rv" data-reveal-line>Orbitra changes that. <span class="em">One catalog. Every marketplace.</span></p>
+  </div>
+</section>
+
+<!-- ══ CARD STACK — "Stop managing listings manually" (fold.money style) ══ -->
+<section class="cardstack-sec sec-light" data-screen-label="Card stack">
+  <div class="wrap">
+    <div class="cardstack-split">
+      <div class="stack-col" id="cardStack">
+        <div class="scard has-pulse">
+          <div class="scard-top"><span class="sname">eBay</span><span class="stime">Today, 2:31 PM</span></div>
+          <div class="scard-body">
+            <div class="sprod">Aurora Headphones<small>SKU-AWH-104 · $129.00</small></div>
+            <span class="scard-tag live"><span class="tag-dot live"></span>LIVE</span>
+          </div>
+        </div>
+        <div class="scard">
+          <div class="scard-top"><span class="sname">Amazon</span><span class="stime">Today, 11:17 AM</span></div>
+          <div class="scard-body">
+            <div class="sprod">Trailhead Backpack<small>SKU-TH-40L · $89.00</small></div>
+            <span class="scard-tag queued"><span class="tag-dot queued"></span>QUEUED</span>
+          </div>
+        </div>
+        <div class="scard has-pulse">
+          <div class="scard-top"><span class="sname">eBay</span><span class="stime">Yesterday, 5:31 PM</span></div>
+          <div class="scard-body">
+            <div class="sprod">Lumen Desk Lamp<small>SKU-LDL-W2 · $74.00</small></div>
+            <span class="scard-tag synced"><span class="tag-dot synced"></span>SYNCED</span>
+          </div>
+        </div>
+        <div class="scard">
+          <div class="scard-top"><span class="sname">Walmart</span><span class="stime">30 May, 12:15 AM</span></div>
+          <div class="scard-body">
+            <div class="sprod">Cedar Candle Set<small>SKU-CS-3PK · $42.00</small></div>
+            <span class="scard-tag"><span class="tag-dot"></span>DRAFT</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-col rv">
+        <div class="eyebrow-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 01-9 9 9 9 0 01-7.5-4M3 12a9 9 0 019-9 9 9 0 017.5 4M3 8v4h4m14 8v-4h-4"/></svg>
+        </div>
+        <h2>Stop managing listings manually.</h2>
+        <div class="tag-pills">
+          <span class="tag-pill"><span class="sparkle">✦</span> No copy-pasting</span>
+          <span class="tag-pill"><span class="sparkle">✦</span> No tab-switching</span>
+        </div>
+        <p class="desc">It's easy to let listings drift out of sync when you're managing four marketplace dashboards by hand. A price changes, a product goes out of stock, a description needs updating — and suddenly you're spending hours on work that should take seconds. Orbitra automatically pulls your catalog from Shopify and publishes to every marketplace. So you can focus on selling, not formatting.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ COMPARISON BARS (lemlist style) ══ -->
+<section class="compare sec-dark" id="compare" data-screen-label="Comparison">
+  <div class="wrap">
+    <div class="compare-head">
+      <span class="pill rv">The difference</span>
+      <h2 class="rv">Save hours on every<br>publishing cycle</h2>
+    </div>
+
+    <div class="compare-block rv">
+      <div class="cb-label">Publishing 2,000 products to eBay</div>
+      <div class="cbar" data-bar><span class="cbar-label">without Orbitra</span><div class="cbar-track"><div class="cbar-fill old" style="--w:95%">4+ hours · manual</div></div></div>
+      <div class="cbar" data-bar><span class="cbar-label">with Orbitra</span><div class="cbar-track"><div class="cbar-fill new" style="--w:14%">5 min</div></div></div>
+    </div>
+
+    <div class="compare-block rv">
+      <div class="cb-label">Updating a price across 4 marketplaces</div>
+      <div class="cbar" data-bar><span class="cbar-label">without Orbitra</span><div class="cbar-track"><div class="cbar-fill old" style="--w:75%">15 min · 4 dashboards</div></div></div>
+      <div class="cbar" data-bar><span class="cbar-label">with Orbitra</span><div class="cbar-track"><div class="cbar-fill new" style="--w:8%">&lt;5s</div></div></div>
+    </div>
+
+    <div class="compare-block rv">
+      <div class="cb-label">Results from syncing your catalog</div>
+      <div class="cbar" data-bar><span class="cbar-label">without Orbitra</span><div class="cbar-track"><div class="cbar-fill old" style="--w:50%">Stale listings</div></div></div>
+      <div class="cbar" data-bar><span class="cbar-label">with Orbitra</span><div class="cbar-track"><div class="cbar-fill new" style="--w:100%">Real-time webhook sync</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PRODUCT SHOWCASE (fold.money style — light) ══ -->
+<section class="showcase sec-light" data-screen-label="Product showcase">
+  <div class="wrap">
+    <div class="showcase-head rv">
+      <span class="eyebrow dark">YOUR COMMAND CENTER</span>
+      <h2>More than a spreadsheet.<br>Your entire catalog, one place.</h2>
+      <p>Filter, search, and publish — directly from one clean interface. No tab-switching. No marketplace dashboards.</p>
+    </div>
+
+    <div class="demo-ui rv">
+      <div class="demo-bar">
+        <div class="demo-dots"><i></i><i></i><i></i></div>
+        <div class="demo-url">app.orbitra.com<b>/catalog</b></div>
+      </div>
+      <div class="demo-body">
+        <div class="demo-head">
+          <div class="dh-t">Catalog <span>3,184 products · synced from Shopify</span></div>
+          <button class="demo-btn">Publish selected →</button>
+        </div>
+        <div class="demo-filters">
+          <span class="demo-chip active">All products</span>
+          <span class="demo-chip">eBay live</span>
+          <span class="demo-chip">Amazon live</span>
+          <span class="demo-chip">Drafts</span>
+          <span class="demo-chip">Unsynced</span>
+        </div>
+        <div class="demo-tbl">
+          <div class="dtbl-row dtbl-head"><div>Product</div><div>eBay</div><div>Amazon</div><div class="col-sync">Status</div></div>
+          <div class="dtbl-row"><div class="dprod"><span class="dimg"></span><span><b>Aurora Wireless Headphones</b><s>SKU-AWH-104</s></span></div><div><span class="dstatus"><span class="dd live"></span>Live</span></div><div><span class="dstatus"><span class="dd live"></span>Live</span></div><div class="col-sync"><span class="dtag synced">Synced</span></div></div>
+          <div class="dtbl-row"><div class="dprod"><span class="dimg"></span><span><b>Trailhead 40L Backpack</b><s>SKU-TH-40L</s></span></div><div><span class="dstatus"><span class="dd live"></span>Live</span></div><div><span class="dstatus"><span class="dd pend"></span>Queued</span></div><div class="col-sync"><span class="dtag synced">Synced</span></div></div>
+          <div class="dtbl-row"><div class="dprod"><span class="dimg"></span><span><b>Lumen Desk Lamp — Walnut</b><s>SKU-LDL-W2</s></span></div><div><span class="dstatus"><span class="dd live"></span>Live</span></div><div><span class="dstatus"><span class="dd off"></span>—</span></div><div class="col-sync"><span class="dtag draft">Draft</span></div></div>
+          <div class="dtbl-row"><div class="dprod"><span class="dimg"></span><span><b>Cedar &amp; Sage Candle Set</b><s>SKU-CS-3PK</s></span></div><div><span class="dstatus"><span class="dd live"></span>Live</span></div><div><span class="dstatus"><span class="dd live"></span>Live</span></div><div class="col-sync"><span class="dtag synced">Synced</span></div></div>
+          <div class="dtbl-row"><div class="dprod"><span class="dimg"></span><span><b>Maplewood Cutting Board</b><s>SKU-MCB-L1</s></span></div><div><span class="dstatus"><span class="dd live"></span>Live</span></div><div><span class="dstatus"><span class="dd live"></span>Live</span></div><div class="col-sync"><span class="dtag synced">Synced</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FEATURE CARDS — Intercom style (replaces "What's inside") ══ -->
+<section class="sec sec-dark" data-screen-label="Feature cards">
+  <div class="wrap">
+    <div style="text-align:center;max-width:640px;margin:0 auto 52px">
+      <span class="pill rv">What's inside</span>
+      <h2 class="rv" style="font-size:clamp(30px,4.5vw,50px);margin-top:16px">Everything you need to sell everywhere</h2>
+    </div>
+
+    <!-- Top row: 2 large cards -->
+    <div class="feat-bento">
+      <div class="fb-card rv">
+        <h3>Bulk Publishing</h3>
+        <p>Submit up to 100,000 products and walk away. Orbitra processes everything in the background.</p>
+        <div class="fb-mock">
+          <div class="fm-head">Publishing job #4821</div>
+          <div class="fm-row"><span class="fm-label">eBay · 2,400 products</span><div class="fm-bar"><div class="fm-bar-fill purple" style="width:82%"></div></div><span class="fm-val">82%</span></div>
+          <div class="fm-row"><span class="fm-label">Amazon · 1,200 products</span><div class="fm-bar"><div class="fm-bar-fill purple" style="width:45%"></div></div><span class="fm-val">45%</span></div>
+          <div class="fm-row" style="border:0;padding-top:10px"><span class="fb-chip green">2,800 live</span><span class="fb-chip amber" style="margin-left:6px">340 queued</span><span class="fb-chip red" style="margin-left:6px">12 failed · auto-retry</span></div>
+        </div>
+      </div>
+
+      <div class="fb-card rv">
+        <h3>Listing Templates</h3>
+        <p>Configure marketplace settings once — category, policies, attributes — and assign to thousands of products.</p>
+        <div class="fb-mock">
+          <div class="fm-head">Template · Electronics (eBay)</div>
+          <div class="fm-row"><span class="fm-label">Brand</span><span class="tm-arrow">→</span><span class="fm-val">eBay "Brand"</span></div>
+          <div class="fm-row"><span class="fm-label">Color</span><span class="tm-arrow">→</span><span class="fm-val">eBay "Color"</span></div>
+          <div class="fm-row"><span class="fm-label">Category</span><span class="tm-arrow">→</span><span class="fm-val">Consumer Electronics</span></div>
+          <div class="fm-row"><span class="fm-label">Markup</span><span class="fm-val"><span class="fb-chip purple">+12%</span></span></div>
+          <div class="fm-row" style="border:0;padding-top:6px"><span class="fb-chip green">Applied to 5,000 products</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom row: 3 smaller cards -->
+    <div class="feat-bento-bottom">
+      <div class="fb-card rv">
+        <h3>Real-time Sync</h3>
+        <p>Update in Shopify — every listing reflects it in seconds.</p>
+        <div class="wh-timeline" style="margin-top:14px">
+          <div class="wh-item"><span class="wh-dot green"></span><span class="wh-text"><b>Price changed</b> $129 → $119</span><span class="wh-time">2.1s ago</span></div>
+          <div class="wh-item"><span class="wh-dot green"></span><span class="wh-text"><b>eBay listing</b> updated</span><span class="wh-time">2.4s ago</span></div>
+          <div class="wh-item"><span class="wh-dot green"></span><span class="wh-text"><b>Amazon listing</b> updated</span><span class="wh-time">3.1s ago</span></div>
+        </div>
+      </div>
+
+      <div class="fb-card rv">
+        <h3>Activity Monitoring</h3>
+        <p>Every API call, every job, every error — logged.</p>
+        <div class="fb-mock" style="margin-top:14px">
+          <div class="fm-row"><span class="fm-label" style="font-family:var(--mono);font-size:11px">POST /sell/inventory</span><span class="fb-chip green">200 · 240ms</span></div>
+          <div class="fm-row"><span class="fm-label" style="font-family:var(--mono);font-size:11px">PUT /listings/item</span><span class="fb-chip green">200 · 312ms</span></div>
+          <div class="fm-row"><span class="fm-label" style="font-family:var(--mono);font-size:11px">POST /sell/inventory</span><span class="fb-chip red">429 · retry</span></div>
+        </div>
+      </div>
+
+      <div class="fb-card rv">
+        <h3>CSV Import</h3>
+        <p>Bulk import with per-row validation.</p>
+        <div class="search-mock" style="margin-top:14px"><span class="sm-icon">🔍</span><span class="sm-text">products_catalog.csv</span></div>
+        <div class="search-results">
+          <div class="sr-item"><span class="sr-name">2,940 rows validated</span><span class="fb-chip green" style="margin-left:auto">100%</span></div>
+          <div class="sr-item"><span class="sr-name">0 errors found</span><span class="fb-chip green" style="margin-left:auto">Clean</span></div>
+          <div class="sr-item"><span class="sr-name">Ready to import</span><span class="sr-arrow">→</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ BENTO MASONRY — "Your products, listings, templates..." ══ -->
+<section class="bento-sec sec-light" data-screen-label="Bento masonry">
+  <div class="wrap">
+    <div class="bento-head rv">
+      <h2>Your Products. Listings. Templates. <span class="fade">Categories. Policies. Logs.</span></h2>
+      <p>All your multi-channel data integrated into one platform. No more switching between four seller dashboards.</p>
+    </div>
+
+    <div class="bento-grid">
+      <!-- Shopify import -->
+      <div class="bento-card span2 rv">
+        <div class="bc-head">
+          <span class="bc-icon" style="background:#95bf47">S</span>
+          <span class="bc-nm">Shopify</span>
+          <span class="bc-st" style="background:rgba(16,185,129,.1);color:#047857">Connected</span>
+        </div>
+        <ul class="bc-mini-list">
+          <li><span class="ml-ck">✓</span>3,184 products synced</li>
+          <li><span class="ml-ck">✓</span>Webhook registered · real-time</li>
+          <li><span class="ml-ck">✓</span>Last sync: 2 minutes ago</li>
+        </ul>
+      </div>
+
+      <!-- eBay listings -->
+      <div class="bento-card rv">
+        <div class="bc-head">
+          <span class="bc-icon" style="background:#e53238">e</span>
+          <span class="bc-nm">eBay</span>
+        </div>
+        <div style="font-size:28px;font-weight:800;color:var(--ink);margin:4px 0">2,400</div>
+        <div class="bc-body">live listings</div>
+        <div class="bc-bar"><div class="bc-bar-fill" style="width:85%;background:var(--teal)"></div></div>
+      </div>
+
+      <!-- Amazon -->
+      <div class="bento-card rv">
+        <div class="bc-head">
+          <span class="bc-icon" style="background:#ff9900;color:#1a1a1a">a</span>
+          <span class="bc-nm">Amazon</span>
+        </div>
+        <div style="font-size:28px;font-weight:800;color:var(--ink);margin:4px 0">1,200</div>
+        <div class="bc-body">queued for publish</div>
+        <div class="bc-bar"><div class="bc-bar-fill" style="width:45%;background:var(--amber)"></div></div>
+      </div>
+
+      <!-- Templates -->
+      <div class="bento-card rv">
+        <div class="bc-head">
+          <span class="bc-icon" style="background:var(--accent)">T</span>
+          <span class="bc-nm">Templates</span>
+        </div>
+        <ul class="bc-mini-list">
+          <li>Electronics (eBay)</li>
+          <li>Apparel (Amazon)</li>
+          <li>Home & Garden</li>
+        </ul>
+      </div>
+
+      <!-- Activity -->
+      <div class="bento-card span2 rv">
+        <div class="bc-head">
+          <span class="bc-icon" style="background:var(--ink)">⚡</span>
+          <span class="bc-nm">Activity log</span>
+          <span class="bc-st" style="background:rgba(16,185,129,.1);color:#047857">98.7% success</span>
+        </div>
+        <ul class="bc-mini-list">
+          <li><span class="ml-ck" style="color:var(--teal)">✓</span>POST /sell/inventory — 200 · 240ms</li>
+          <li><span class="ml-ck" style="color:var(--teal)">✓</span>PUT /listings/item — 200 · 312ms</li>
+          <li><span class="ml-ck" style="color:var(--red)">✗</span>POST /sell/inventory — 429 · auto-retry</li>
+        </ul>
+      </div>
+
+      <!-- Etsy soon -->
+      <div class="bento-card rv" style="opacity:.7">
+        <div class="bc-head">
+          <span class="bc-icon" style="background:#f56400">E</span>
+          <span class="bc-nm">Etsy</span>
+          <span class="bc-st" style="background:rgba(245,158,11,.1);color:#92400e">Coming soon</span>
+        </div>
+        <div class="bc-body">Taxonomy, shipping profiles, and who-made-it declarations</div>
+      </div>
+
+      <!-- Walmart soon -->
+      <div class="bento-card rv" style="opacity:.7">
+        <div class="bc-head">
+          <span class="bc-icon" style="background:#0071dc">W</span>
+          <span class="bc-nm">Walmart</span>
+          <span class="bc-st" style="background:rgba(245,158,11,.1);color:#92400e">Coming soon</span>
+        </div>
+        <div class="bc-body">Item taxonomy, fulfillment, rich media</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FLOATING INTEGRATIONS ══ -->
+<section class="integ-sec sec-light" data-screen-label="Floating integrations" style="background:var(--surface2)">
+  <div class="wrap">
+    <div class="integ-cloud rv">
+      <span class="integ-icon" style="--sz:64px;--c:#95bf47;top:8%;left:2%;--dl:0s">S</span>
+      <span class="integ-icon" style="--sz:52px;--c:#e53238;top:0%;left:22%;--dl:.4s">e</span>
+      <span class="integ-icon" style="--sz:58px;--c:#ff9900;color:#1a1a1a;top:4%;left:44%;--dl:.8s">a</span>
+      <span class="integ-icon" style="--sz:48px;--c:#f56400;top:12%;left:64%;--dl:1.2s">E</span>
+      <span class="integ-icon" style="--sz:56px;--c:#0071dc;top:2%;left:82%;--dl:1.6s">W</span>
+      <span class="integ-icon" style="--sz:44px;--c:#34313f;color:#fff;top:55%;left:6%;--dl:2s;background:#34313f">B</span>
+      <span class="integ-icon" style="--sz:50px;--c:#7f54b3;color:#fff;top:48%;left:24%;--dl:2.4s;background:#7f54b3">W</span>
+      <span class="integ-icon" style="--sz:42px;--c:#1a1a1a;color:#fff;top:58%;left:46%;--dl:2.8s;background:#1a1a1a">S</span>
+    </div>
+    <div class="integ-text rv">
+      <span class="eyebrow dark">INTEGRATIONS</span>
+      <h2>Will it work with my platform?</h2>
+      <p>Import from Shopify, BigCommerce, WooCommerce, and Shopline. Publish to eBay, Amazon, Etsy, and Walmart. <strong>Yes.</strong></p>
+      <a href="integrations.html" class="integ-link">Explore the integrations library <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ DARK TEMPLATE SHOWCASE (lemlist style) ══ -->
+<section class="tmpl-sec sec-dark" data-screen-label="Template showcase">
+  <div class="wrap">
+    <div class="tmpl-head rv">
+      <h2>Configure once.<br>Publish to thousands.</h2>
+      <p>Create reusable listing templates for each marketplace. Map your product attributes, set policies, and assign to any number of products.</p>
+    </div>
+
+    <div class="tmpl-split">
+      <div class="tmpl-mock rv">
+        <div class="tm-head"><b>Template · Electronics (eBay)</b><span class="st" style="background:var(--accent-soft);color:var(--accent-light);font-size:11px;font-weight:700;padding:3px 10px;border-radius:6px">Template</span></div>
+        <div class="tm-row"><span class="tm-field">{{product.brand}}</span><span class="tm-arrow">→</span><span class="tm-mapped">eBay "Brand"</span></div>
+        <div class="tm-row"><span class="tm-field">{{product.color}}</span><span class="tm-arrow">→</span><span class="tm-mapped">eBay "Color"</span></div>
+        <div class="tm-row"><span class="tm-field">{{product.material}}</span><span class="tm-arrow">→</span><span class="tm-mapped">eBay "Material"</span></div>
+        <div class="tm-row"><span class="tm-field">{{product.price}}</span><span class="tm-arrow">→</span><span class="tm-mapped">eBay price + 12%</span></div>
+        <div class="tm-row"><span class="tm-field">Condition</span><span class="tm-arrow">→</span><span class="tm-mapped">New with tags</span></div>
+      </div>
+
+      <div class="tmpl-info rv">
+        <div class="ti-card">
+          <div class="ti-h"><span class="ti-num">5,000</span></div>
+          <p>products using this template — all published with the right category, condition, and policies pre-filled.</p>
+        </div>
+        <div class="ti-card">
+          <div class="ti-h"><b>Supported fields</b></div>
+          <p>Category tree, item specifics, business policies, condition, listing type, price markup, and fulfillment settings — all configurable per template.</p>
+        </div>
+        <div class="ti-card">
+          <div class="ti-h"><b>Multiple templates</b></div>
+          <p>Create as many templates as you need — one per marketplace, one per product category, or one per brand.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tmpl-quote rv">
+      <span class="tq-av">JR</span>
+      <span class="tq-text">"We set up our templates once and now publishing to both eBay and Amazon takes minutes. <b>— James R., Consumer electronics seller</b>"</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIALS (light) ══ -->
+<section class="sec sec-light" data-screen-label="Testimonials">
+  <div class="wrap">
+    <div style="text-align:center;max-width:540px;margin:0 auto 48px">
+      <span class="eyebrow dark rv">LOVED BY MERCHANTS</span>
+      <h2 class="rv" style="font-size:clamp(30px,4.5vw,50px);margin-top:14px;color:var(--ink)">Real results from real sellers</h2>
+    </div>
+    <div class="test-grid">
+      <div class="test-card rv">
+        <p class="test-quote">We were managing 3,000 SKUs across eBay and Amazon by hand — a full-time job. Orbitra cut that to almost nothing. Templates once, publish in minutes.</p>
+        <div class="test-attr"><span class="test-av">JR</span><span><b>James R.</b><s>Consumer electronics seller</s></span></div>
+      </div>
+      <div class="test-card rv">
+        <p class="test-quote">Connecting Shopify took under 10 minutes and my entire catalog was in Orbitra the same afternoon. The webhook sync alone saves me hours every week.</p>
+        <div class="test-attr"><span class="test-av">PM</span><span><b>Priya M.</b><s>Home &amp; lifestyle brand</s></span></div>
+      </div>
+      <div class="test-card rv">
+        <p class="test-quote">We clicked publish and our whole catalog was submitted to Amazon. The template system means we never think about attribute requirements again.</p>
+        <div class="test-attr"><span class="test-av">CD</span><span><b>Carlos D.</b><s>Sporting goods retailer</s></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FAQ (dark — lemlist style) ══ -->
+<section class="sec sec-dark2" data-screen-label="FAQ">
+  <div class="wrap">
+    <div class="faq-layout">
+      <div class="faq-left rv">
+        <h2>Frequently<br>Asked<br>Questions</h2>
+        <p>Everything you need to know before getting started.</p>
+        <a href="#" class="btn btn-primary">Try for free <span class="arr">→</span></a>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item rv"><summary class="faq-q">Is there a free plan?<span class="plus"></span></summary><div class="faq-a">Yes. The Starter plan is free forever — up to 500 products, 1 source platform, 1 marketplace. No credit card required.</div></details>
+        <details class="faq-item rv"><summary class="faq-q">Which marketplaces are live right now?<span class="plus"></span></summary><div class="faq-a">eBay publishing is fully live. Amazon account connection is live with listing publishing in active development. Etsy and Walmart are on the roadmap.</div></details>
+        <details class="faq-item rv"><summary class="faq-q">How fast is the webhook sync?<span class="plus"></span></summary><div class="faq-a">Under 5 seconds. When you update a product in Shopify, Orbitra receives the webhook and pushes the change to every active marketplace listing automatically.</div></details>
+        <details class="faq-item rv"><summary class="faq-q">Can I really publish 100,000 products at once?<span class="plus"></span></summary><div class="faq-a">Yes. Orbitra's bulk publishing pipeline processes up to 100,000 products in a single background request, with automatic retries on failures.</div></details>
+        <details class="faq-item rv"><summary class="faq-q">Do you charge per listing?<span class="plus"></span></summary><div class="faq-a">No. Orbitra charges a flat monthly fee. There are no per-listing fees, no per-marketplace fees, and no transaction fees.</div></details>
+        <details class="faq-item rv"><summary class="faq-q">What happens if a listing fails?<span class="plus"></span></summary><div class="faq-a">Orbitra retries automatically up to 3 times. If it still fails, you see the exact error in your activity logs and can retry with one click.</div></details>
+        <details class="faq-item rv"><summary class="faq-q">Can I import from multiple platforms?<span class="plus"></span></summary><div class="faq-a">Shopify is live now. BigCommerce, WooCommerce, and Shopline are coming soon. Growth and Scale plans support all source platforms.</div></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FINAL CTA ══ -->
+<section class="final-cta" data-screen-label="Final CTA">
+  <div class="final-glow"></div>
+  <div class="wrap">
+    <h2 class="rv">Stop managing listings manually.</h2>
+    <p class="rv">Start free. No credit card required. Your catalog could be live on eBay today.</p>
+    <div class="ctas rv">
+      <a href="#" class="btn btn-primary">Get started free <span class="arr">→</span></a>
+      <a href="pricing.html" class="btn btn-outline">View pricing</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="#" class="logo">
+          <span class="logo-mark"><span class="ring"></span><span class="ring tilt"></span><span class="core"></span></span>
+          Orbitra
+        </a>
+        <p>Multi-channel selling, simplified.</p>
+        <div class="foot-social"><a href="#">X</a><a href="#">in</a><a href="#">▶</a></div>
+      </div>
+      <div class="foot-col"><h4>Product</h4><a href="features.html">Features</a><a href="integrations.html">Integrations</a><a href="pricing.html">Pricing</a><a href="roadmap.html">Roadmap</a></div>
+      <div class="foot-col"><h4>Resources</h4><a href="#">Documentation</a><a href="#">Getting started</a><a href="#">API reference</a><a href="#">Blog</a></div>
+      <div class="foot-col"><h4>Company</h4><a href="#">About</a><a href="#">Careers</a><a href="#">Contact</a><a href="#">Privacy</a></div>
+    </div>
+    <div class="foot-bottom"><span>© 2025 Orbitra. All rights reserved.</span></div>
+  </div>
+</footer>
+
+<script src="v2-app.js"></script>
+</body>
+</html>
